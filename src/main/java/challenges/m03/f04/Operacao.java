@@ -4,25 +4,28 @@ public enum Operacao {
   SOMA("+") {
     @Override
     public double aplicar(double a, double b) {
-      throw new UnsupportedOperationException("TODO: implementar");
+      return a + b;
     }
   },
   SUBTRACAO("-") {
     @Override
     public double aplicar(double a, double b) {
-      throw new UnsupportedOperationException("TODO: implementar");
+      return a - b;
     }
   },
   MULTIPLICACAO("*") {
     @Override
     public double aplicar(double a, double b) {
-      throw new UnsupportedOperationException("TODO: implementar");
+      return a * b;
     }
   },
   DIVISAO("/") {
     @Override
     public double aplicar(double a, double b) {
-      throw new UnsupportedOperationException("TODO: implementar");
+      if (b == 0) {
+        throw new ArithmeticException("Nao podemos dividir um numero por 0");
+      }
+      return a / b;
     }
   };
 
@@ -35,6 +38,11 @@ public enum Operacao {
   public abstract double aplicar(double a, double b);
 
   public static Operacao porSimbolo(String simbolo) {
-    throw new UnsupportedOperationException("TODO: implementar");
+    for (Operacao op : values()) {
+      if (op.simbolo.equals(simbolo)) {
+        return op;
+      }
+    }
+    throw new IllegalArgumentException("Símbolo inválido: " + simbolo);
   }
 }

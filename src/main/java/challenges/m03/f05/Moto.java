@@ -4,11 +4,11 @@ public final class Moto implements Veiculo {
 
   @Override
   public int eixos() {
-    throw new UnsupportedOperationException("TODO: implementar");
+    return 2;
   }
 
   @Override
   public double valorPedagio() {
-    throw new UnsupportedOperationException("TODO: implementar");
+    return 0.0;
   }
 }

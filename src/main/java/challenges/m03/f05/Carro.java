@@ -4,6 +4,6 @@ public final class Carro implements Veiculo {
 
   @Override
   public int eixos() {
-    throw new UnsupportedOperationException("TODO: implementar");
+    return 2;
   }
 }

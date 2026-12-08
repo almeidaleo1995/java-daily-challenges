@@ -1,6 +1,6 @@
 # Progresso
 
-**Título:** Júnior · **XP:** 1270 · **Chefes:** 2/15
+**Título:** Júnior · **XP:** 1310 · **Chefes:** 3/15
 
 ## Mundo 1 — Sintaxe, Strings e Arrays ✅ concluído
 
@@ -63,18 +63,16 @@
 - [x] [2.24 Histórico de Navegação](m02-collections/f24-historico-de-navegacao/README.md) ⭐⭐☆☆☆ +20 XP
 - [x] 👑 [Chefe: Conta Bancária com Extrato](m02-collections/chefe-conta-bancaria/README.md) ⭐⭐⭐⭐⭐ +50 XP
 
-## Mundo 3 — POO ▶ em andamento
+## Mundo 3 — POO ✅ concluído
 
 - [x] [3.01 Temperatura](m03-poo/f01-temperatura/README.md) ⭐⭐☆☆☆ +20 XP
 - [x] [3.02 Produto](m03-poo/f02-produto/README.md) ⭐⭐☆☆☆ +20 XP
 - [x] [3.03 Formas](m03-poo/f03-formas/README.md) ⭐⭐☆☆☆ +20 XP
 - [x] [3.04 Calculadora de Enum](m03-poo/f04-calculadora-de-enum/README.md) ⭐⭐☆☆☆ +20 XP
 - [x] [3.05 Pedágio](m03-poo/f05-pedagio/README.md) ⭐⭐☆☆☆ +20 XP
-- [ ] 👑 [Chefe: Mercadinho v1 — Estoque](m03-poo/chefe-mercadinho-v1-estoque/README.md) ⭐⭐⭐⭐☆ +40 XP
+- [x] 👑 [Chefe: Mercadinho v1 — Estoque](m03-poo/chefe-mercadinho-v1-estoque/README.md) ⭐⭐⭐⭐☆ +40 XP
 
-## Mundo 4 — Exceções 🔒
-
-_Desbloqueia ao vencer o chefe do mundo anterior._
+## Mundo 4 — Exceções ▶ em andamento
 
 - [ ] [4.01 Saque Checado](m04-excecoes/f01-saque-checado/README.md) ⭐⭐☆☆☆ +20 XP
 - [ ] [4.02 Conexão Sempre Fechada](m04-excecoes/f02-conexao-sempre-fechada/README.md) ⭐⭐☆☆☆ +20 XP
